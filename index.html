@@ -1,13 +1,95 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>afrishop</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AfriShop - Site vitrine</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-    <h1>bienvenue sur afrishop</h1>
-    <p>decouver nos produits</p>
+
+    <!-- MENU DE NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">AfriShop</h1>
+
+            <ul class="menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECTION ACCUEIL -->
+    <section id="accueil" class="hero">
+        <h2>Découvrez le savoir-faire africain</h2>
+
+        <p>
+            Des produits authentiques, locaux et de qualité.
+        </p>
+
+        <a href="#produits" class="btn">
+            Découvrir nos produits
+        </a>
+    </section>
+
+    <!-- SECTION A PROPOS -->
+    <section id="apropos" class="apropos">
+        <h2>À propos</h2>
+        <p>
+            AfriShop valorise les produits africains
+            et le savoir-faire de nos artisans.
+        </p>
+    </section>
+
+    <!-- SECTION PRODUITS -->
+    <section id="produits" class="produits">
+
+        <h2>Nos produits</h2>
+
+        <div class="product-container">
+
+            <!-- PRODUIT 1 -->
+            <div class="product-card">
+                <div class="product-image image1">
+                    👕
+                </div>
+                <h3>Mode africaine</h3>
+            </div>
+
+            <!-- PRODUIT 2 -->
+            <div class="product-card">
+                <div class="product-image image2">
+                    🧺
+                </div>
+                <h3>Artisanat</h3>
+            </div>
+
+            <!-- PRODUIT 3 -->
+            <div class="product-card">
+                <div class="product-image image3">
+                    ☕
+                </div>
+                <h3>Produits locaux</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contactez-nous</h2>
+        <p>contact@afrishop.example</p>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p>© 2026 AfriShop — Tous droits réservés</p>
+    </footer>
+
 </body>
 </html>
